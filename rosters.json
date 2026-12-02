@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T06:58:30+00:00",
+ "updated": "2026-12-02T04:36:31+00:00",
  "teams": {
   "ARI": [],
   "ATL": [],
@@ -88,15 +88,9 @@
   "PIT": [],
   "SF": [
    {
-    "id": "1493157419927343114",
-    "name": "Dj556yk",
-    "avatar": "https://cdn.discordapp.com/avatars/1493157419927343114/523179a2d11b5689d8e95f8e25487a15.png?size=96",
-    "fo": true
-   },
-   {
     "id": "824080057097125928",
     "name": "Fw_chase98",
-    "avatar": "https://cdn.discordapp.com/avatars/824080057097125928/f625aeb947785b2fff6d6587bfb77f45.png?size=96"
+    "avatar": "https://cdn.discordapp.com/avatars/824080057097125928/5eafa70ca9544246122e0bce7807e94f.png?size=96"
    }
   ],
   "SEA": [
