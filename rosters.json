@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T06:02:06+00:00",
+ "updated": "2026-12-22T10:26:04+00:00",
  "teams": {
   "ARI": [],
   "ATL": [],
@@ -59,11 +59,6 @@
   "MIN": [],
   "NE": [],
   "NO": [
-   {
-    "id": "718607233738342422",
-    "name": "14shockers",
-    "avatar": "https://cdn.discordapp.com/avatars/718607233738342422/2c62f40387fe50b67959968bb9b68b51.png?size=96"
-   },
    {
     "id": "1518109677077004378",
     "name": "THANOS",
