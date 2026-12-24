@@ -459,19 +459,6 @@
    "avatar": "https://cdn.discordapp.com/avatars/1530439811901423777/597a7d2f2ed8b91ef40a07a71f69ef1e.png?size=96"
   },
   {
-   "id": 54,
-   "name": "нех",
-   "pos": [
-    "WR",
-    "Short"
-   ],
-   "discord": "1530752930586820750",
-   "avatar": "https://cdn.discordapp.com/avatars/1530752930586820750/ab848ca1d1b667efce0f8689bbe25996.png?size=96",
-   "locked": true,
-   "posAt": 1790995781118,
-   "posNotified": 1790995781118
-  },
-  {
    "id": 57,
    "name": "Caiden",
    "pos": [],
@@ -483,7 +470,7 @@
    "name": "նⱪ𝘝",
    "pos": [],
    "discord": "1547583409646207040",
-   "avatar": "https://cdn.discordapp.com/avatars/1547583409646207040/cba318ac4dd924140a3e458a08657687.png?size=96"
+   "avatar": "https://cdn.discordapp.com/avatars/1547583409646207040/f95fec43c28df18006699b76a17ea660.png?size=96"
   },
   {
    "id": 60,
@@ -1143,20 +1130,6 @@
    "pos": [],
    "discord": "1458204788985434198",
    "avatar": "https://cdn.discordapp.com/avatars/1458204788985434198/a0b701328885faabbfe0a803127ad86e.png?size=96"
-  },
-  {
-   "id": 196,
-   "name": "lord heals",
-   "pos": [
-    "QB",
-    "WR",
-    "S"
-   ],
-   "discord": "1458997210254676130",
-   "avatar": "https://cdn.discordapp.com/avatars/1458997210254676130/6b03d1292e7ce134b4bf29e60f99c21e.png?size=96",
-   "locked": true,
-   "posAt": 1791070762184,
-   "posNotified": 1791070762184
   },
   {
    "id": 198,
