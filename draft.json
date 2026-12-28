@@ -1328,8 +1328,10 @@
   },
   {
    "id": 238,
-   "name": "Zay2Cold",
-   "pos": [],
+   "name": "A22",
+   "pos": [
+    "K/P"
+   ],
    "discord": "1551778618168971364",
    "avatar": "https://cdn.discordapp.com/avatars/1551778618168971364/7cadc09de5dcdbaeab2a5f213cbb9d7f.png?size=96"
   },
@@ -1371,7 +1373,7 @@
     "QB"
    ],
    "discord": "1280377167565422604",
-   "avatar": "https://cdn.discordapp.com/avatars/1280377167565422604/b32eb3e0d0a6f96461606678df2ec0b7.png?size=96",
+   "avatar": "https://cdn.discordapp.com/avatars/1280377167565422604/6123614ef796c854d092cff280391d14.png?size=96",
    "locked": true
   },
   {
